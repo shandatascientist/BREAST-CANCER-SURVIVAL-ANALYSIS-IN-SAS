@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:05:14Z",
+  "_captured_run_id": "r_8cd06c7710c54e138bf264849798f72a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PROJECTC (20 rows, 24 columns).",
+    "NOTE: DATA PROJECTC",
+    "NOTE: Processing inline DATALINES (20 lines)",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

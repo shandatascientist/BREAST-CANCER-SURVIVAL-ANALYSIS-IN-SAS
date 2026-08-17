@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:05:14Z",
+  "_captured_run_id": "r_0ded5c3df2d04b708a9535fb1d69901e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PROJECTC (20 rows, 24 columns).",
+    "NOTE: Table ER1 created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC SGPLOT data=ER1",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

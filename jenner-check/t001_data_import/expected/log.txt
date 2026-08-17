@@ -1,0 +1,13 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA PROJECTC
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote PROJECTC (20 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=PROJECTC
+
+NOTE: PROC PRINT completed: 20 observations printed, 24 variables

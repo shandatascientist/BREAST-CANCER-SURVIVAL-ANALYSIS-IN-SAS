@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:05:14Z",
+  "_captured_run_id": "r_1d88f8e03e8d4a0a871d1294e1b9a8fc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PROJECTC (20 rows, 24 columns).",
+    "NOTE: PROC LIFETEST data=PROJECTC",
+    "NOTE: Using Python lifelines version 0.30.3",
+    "NOTE: ODS plot written: survival_strata.spec.json",
+    "NOTE: PROC LIFETEST completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
