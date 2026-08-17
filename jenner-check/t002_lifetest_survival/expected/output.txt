@@ -1,0 +1,135 @@
+The LIFETEST Procedure
+
+
+Stratum 1: MORPHOLOGY = Ductal
+
+
+                             Product-Limit Survival Estimates                              
+
+     DFS            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0           11
+  6.0000  *                                                                  0           10
+  9.0000  *                                                                  0            9
+ 24.0000              0.8889    0.1111                   0.1048              1            8
+ 27.0000  *                                                                  1            7
+ 28.0000              0.7619    0.2381                   0.1479              2            6
+ 30.0000  *                                                                  2            5
+ 31.0000              0.6095    0.3905                   0.1805              3            4
+ 33.0000              0.4571    0.5429                   0.1891              4            3
+ 36.0000              0.3048    0.6952                   0.1771              5            2
+ 40.0000              0.1524    0.8476                   0.1395              6            1
+ 42.0000              0.0000    1.0000                   0.0000              7            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75          40.000  LOGLOG            31.000       42.000
+         50          33.000  LOGLOG            24.000       40.000
+         25          31.000  LOGLOG            24.000       36.000
+
+    Mean  Standard Error
+--------  --------------
+  33.956           2.248
+
+Stratum 2: MORPHOLOGY = Medullary
+
+
+                             Product-Limit Survival Estimates                              
+
+     DFS            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            2
+ 14.0000  *                                                                  0            1
+ 39.0000              0.0000    1.0000                   0.0000              1            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75          39.000  LOGLOG                 .            .
+         50          39.000  LOGLOG                 .            .
+         25          39.000  LOGLOG                 .            .
+
+    Mean  Standard Error
+--------  --------------
+  39.000               .
+
+Stratum 3: MORPHOLOGY = Mucinous
+
+
+                             Product-Limit Survival Estimates                              
+
+     DFS            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            2
+ 12.0000  *                                                                  0            1
+ 45.0000              0.0000    1.0000                   0.0000              1            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75          45.000  LOGLOG                 .            .
+         50          45.000  LOGLOG                 .            .
+         25          45.000  LOGLOG                 .            .
+
+    Mean  Standard Error
+--------  --------------
+  45.000               .
+
+      Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  MORPHOLOGY     Total    Failed  Censored  Percent Censored
+--------  ----------  --------  --------  --------  ----------------
+       1  Ductal            11         7         4             36.36
+       2  Lobular            5         0         5            100.00
+       3  Medullary          2         1         1             50.00
+       4  Mucinous           2         1         1             50.00
+   Total                    20         9        11             55.00
+
+       Rank Statistics        
+
+MORPHOLOGY  Log-Rank  Wilcoxon
+----------  --------  --------
+Ductal        1.7564   10.0000
+Lobular       0.0000    0.0000
+Medullary     0.0385   -2.0000
+Mucinous     -1.7949   -8.0000
+
+   Covariance Matrix for the Log-Rank Statistics   
+
+MORPHOLOGY    Ductal   Lobular  Medullary  Mucinous
+----------  --------  --------  ---------  --------
+Ductal        1.7101    0.0000    -0.6190   -1.0912
+Lobular       0.0000    0.0000     0.0000    0.0000
+Medullary    -0.6190    0.0000     0.7902   -0.1713
+Mucinous     -1.0912    0.0000    -0.1713    1.2625
+
+   Covariance Matrix for the Wilcoxon Statistics   
+
+MORPHOLOGY    Ductal   Lobular  Medullary  Mucinous
+----------  --------  --------  ---------  --------
+Ductal       63.0000    0.0000   -30.0000  -33.0000
+Lobular       0.0000    0.0000     0.0000    0.0000
+Medullary   -30.0000    0.0000    36.0000   -6.0000
+Mucinous    -33.0000    0.0000    -6.0000   39.0000
+
+          Test of Equality over Strata          
+
+Test       Chi-Square        DF  Pr > Chi-Square
+---------  ----------  --------  ---------------
+Log-Rank       2.6066         3           0.4563
+Wilcoxon       0.0000         3           1.0000
+-2Log(LR)      3.7905         3           0.2850
+

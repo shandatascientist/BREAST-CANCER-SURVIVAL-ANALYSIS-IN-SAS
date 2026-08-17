@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:05:14Z",
+  "_captured_run_id": "r_5c298ccd4caf473d98b40474c4b6c941",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PROJECTC (20 rows, 24 columns).",
+    "NOTE: ODS Graphics is ON (width=6.4in, height=4.8in, format=SVG).",
+    "NOTE: PROC SGPLOT data=ER1",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

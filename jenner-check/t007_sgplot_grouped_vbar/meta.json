@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_sgplot_grouped_vbar",
+  "source_file": "Visualisation with breast cancer dataset.sas",
+  "source_blob_sha": "aba3bb38cad88cab95258882614fe47907277908",
+  "source_commit": "e4642b2b0063a812b8ea36f69086b34a87d4a6cf",
+  "source_lines": "517-520",
+  "notes": "Grouped PROC SGPLOT vbar (MORPHOLOGY grouped by DISEASESTATUS), run unmodified against the mock PROJECTC dataset instead of the undefined work.project the original references from this point onward (apparent typo for work.projectc in the source)."
+}

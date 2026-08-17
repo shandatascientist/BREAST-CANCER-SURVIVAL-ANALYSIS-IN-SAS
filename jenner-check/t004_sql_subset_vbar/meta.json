@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sql_subset_vbar",
+  "source_file": "Visualisation with breast cancer dataset.sas",
+  "source_blob_sha": "aba3bb38cad88cab95258882614fe47907277908",
+  "source_commit": "e4642b2b0063a812b8ea36f69086b34a87d4a6cf",
+  "source_lines": "153-163",
+  "notes": "PROC SQL receptor-subgroup cohort (ER1: ER+/PR+/HER2-/LETROZOLE) filtered from the mock PROJECTC dataset, then PROC SGPLOT vbar of DFS for that cohort, run unmodified."
+}

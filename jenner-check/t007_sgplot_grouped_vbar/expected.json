@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:05:14Z",
+  "_captured_run_id": "r_2a9569a17eca40c3820009fda0098314",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PROJECTC (20 rows, 24 columns).",
+    "NOTE: Processing inline DATALINES (20 lines)",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC SGPLOT data=PROJECTC",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

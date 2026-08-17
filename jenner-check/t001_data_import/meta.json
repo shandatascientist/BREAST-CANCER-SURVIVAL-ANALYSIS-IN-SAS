@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_import",
+  "source_file": "Visualisation with breast cancer dataset.sas",
+  "source_blob_sha": "aba3bb38cad88cab95258882614fe47907277908",
+  "source_commit": "e4642b2b0063a812b8ea36f69086b34a87d4a6cf",
+  "source_lines": "1-7",
+  "notes": "PROC IMPORT of a personal SAS Studio CSV path substituted with an inline mock PROJECTC dataset (20 rows, 24 cols) covering every column the full script reads; PROC PRINT kept verbatim."
+}
